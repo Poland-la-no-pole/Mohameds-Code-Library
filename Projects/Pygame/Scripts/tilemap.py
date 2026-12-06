@@ -15,8 +15,6 @@ class Tilemap:
             self.tilemap[str(-251 + i) + ";10"] = {"type": "grass", "variant": 1, "pos": (-251 + i, 10)}
             for t in range(20):
                 self.tilemap[str(-251 + i) + ";" + str(11 + t)] = {"type": "grass", "variant": 8, "pos": (-251 + i, 11 + t)}
-        for i in range(10):
-            self.tilemap["10;" + str(0 + i)] = {"type": "stone", "variant": 1, "pos": (10, 0 + i)}
 
 
 
