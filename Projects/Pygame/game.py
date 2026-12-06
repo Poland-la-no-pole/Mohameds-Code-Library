@@ -24,22 +24,20 @@ class Game:
 
         self.tilemap = Tilemap(self)
 
-        
-
         self.assets = {
-            "player": load_image("data/images/entities/player.png"), #random/heart.png
-            "player/idle": Animation(load_images("data/images/entities/player/idle"), img_dur=6),
-            "player/run": Animation(load_images("data/images/entities/player/run"), img_dur=4),
-            "player/jump": Animation(load_images("data/images/entities/player/jump"), img_dur=6),
-            "player/slide": Animation(load_images("data/images/entities/player/slide"), img_dur=6),
-            "player/wall_slide": Animation(load_images("data/images/entities/player/wall_slide"), img_dur=6),
+            "player": load_image("entities/player.png"), #random/heart.png
+            "player/idle": Animation(load_images("player/idle"), img_dur=6),
+            "player/run": Animation(load_images("entities/player/run"), img_dur=4),
+            "player/jump": Animation(load_images("entities/player/jump"), img_dur=6),
+            "player/slide": Animation(load_images("entities/player/slide"), img_dur=6),
+            "player/wall_slide": Animation(load_images("entities/player/wall_slide"), img_dur=6),
 
-            "decor": load_images("data/images/tiles/decor"),
-            "large_decor": load_images("data/images/tiles/large_decor"),
-            "grass": load_images("data/images/tiles/grass"),
-            "stone": load_images("data/images/tiles/stone"),
-            "clouds": load_images("data/images/clouds"),
-            "background": load_image("data/images/background.png"),}
+            "decor": load_images("tiles/decor"),
+            "large_decor": load_images("tiles/large_decor"),
+            "grass": load_images("tiles/grass"),
+            "stone": load_images("tiles/stone"),
+            "clouds": load_images("clouds"),
+            "background": load_image("background.png"),}
 
         self.clouds_speed = 1.005
         self.made_in_heaven = False
@@ -70,8 +68,6 @@ class Game:
 
                 else:
                     self.clouds.speed_multiplier += (1.0 - self.clouds.speed_multiplier) * 0.01
-
-
 
             self.display.blit(pygame.transform.scale(self.assets["background"], (400, 400)), (0, 0))
 
