@@ -1,4 +1,5 @@
 import tkinter as tk
+import tkinter.scrolledtext as tksc
 
 #TODO: Modify the test_my_button function to use the get method 
 #of ent_password to alter the label you created in frame_auth
@@ -43,4 +44,8 @@ lbl_display = tk.Label(frame_auth,text='Password:', font='Arial')
 lbl_display.pack(padx=5)
 
 frame_login.tkraise()
+
+test_textbox = tksc.ScrolledText(frame_auth)
+test_textbox.configure(height=10, width=50)
+test_textbox.pack()
 root.mainloop()

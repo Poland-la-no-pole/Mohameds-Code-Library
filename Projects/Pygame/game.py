@@ -1,4 +1,7 @@
 import pygame
+import PyInstaller
+import pygame_gui
+import pytweening 
 import sys
 
 from Scripts.entities import *
@@ -21,6 +24,11 @@ class Game:
 
 
         self.tilemap = Tilemap(self)
+
+        for i in range(500):
+            self.tilemap.tilemap[str(-251 + i) + ";10"] = {"type": "grass", "variant": 1, "pos": (-251 + i, 10)}
+            for t in range(20):
+                self.tilemap.tilemap[str(-251 + i) + ";" + str(11 + t)] = {"type": "grass", "variant": 8, "pos": (-251 + i, 11 + t)}
 
         self.assets = {
             "player": load_image("entities/player.png"), #random/heart.png

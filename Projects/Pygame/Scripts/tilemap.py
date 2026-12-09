@@ -11,13 +11,6 @@ class Tilemap:
         self.tilemap = {}
         self.offgrid_tiles = []
 
-        for i in range(500):
-            self.tilemap[str(-251 + i) + ";10"] = {"type": "grass", "variant": 1, "pos": (-251 + i, 10)}
-            for t in range(20):
-                self.tilemap[str(-251 + i) + ";" + str(11 + t)] = {"type": "grass", "variant": 8, "pos": (-251 + i, 11 + t)}
-
-
-
     def tiles_around(self, pos):
         tiles = []
         tile_loc = (int(pos[0] // self.tile_size), int(pos[1] // self.tile_size))
