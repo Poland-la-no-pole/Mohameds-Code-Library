@@ -33,7 +33,7 @@ ent_password = tk.Entry(frame_login, bd=3, show='*')
 ent_password.pack(pady=5)
 
 # Add this code before the code that creates your "Login" button
-bt_image = tk.PhotoImage(file="button.gif")
+bt_image = tk.PhotoImage(file="dig.png")
 bt_image = bt_image.subsample(10,10)
 
 btn_login = tk.Button(frame_login, text='Login', command=test_my_button, bg='azure2', image=bt_image)
